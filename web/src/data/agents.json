@@ -255,7 +255,7 @@
     },
     {
         "name": "worker",
-        "description": "Fast, scoped code-execution subagent on the flash tier",
+        "description": "Fast, scoped code-execution subagent for low-effort, bounded tasks",
         "skills": [
             "clean-code",
             "lint-and-validate",

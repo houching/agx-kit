@@ -22,7 +22,7 @@ AGX Kit installs a complete `.agents/` workspace contract. Antigravity is the su
 | Capability | Production implementation |
 | --- | --- |
 | Rules and skill discovery | `.agents/rules/`, `.agents/skills/`, `.agents/workflows/` |
-| Specialist routing | 24 role definitions and intelligent-routing skills |
+| Specialist routing | 25 role definitions and intelligent-routing skills |
 | Persistent context | `.agents/memory/` and context-compression guidance |
 | Orchestration | `/coordinate`, `/orchestrate`, Antigravity `/agents` and `/tasks` |
 | MCP | Workspace config plus explicit, backup-aware sync helper |
@@ -164,7 +164,7 @@ Plugin installation is optional; the repository-native `.agents/` workspace rema
 
 | Component | Count | Purpose |
 | --- | ---: | --- |
-| Agents | 24 | Domain specialist and orchestration role definitions |
+| Agents | 25 | Domain specialist and orchestration role definitions |
 | Skills | 56 | Progressive domain knowledge and executable validation helpers |
 | Workflows | 16 | Repeatable slash-command procedures |
 | Rules | 7 | Workspace-wide routing, spec-gate, safety, design, and coding constraints |

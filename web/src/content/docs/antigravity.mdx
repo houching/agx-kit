@@ -81,12 +81,12 @@ For teams who prefer a packaged install, the plugin builder produces a local Ant
 
 ---
 
-## Planner + Flash Worker Pattern
+## Planner + Scoped Worker Pattern
 
-Pair a high-reasoning planner in the main session with the scoped `worker` subagent (`model: flash`) to keep quota costs low and prevent whole-file read spam:
+Pair a high-reasoning planner in the main session with the scoped `worker` subagent (`model: inherit` by default, or your runtime's fastest/low-effort option) to keep quota costs low and prevent whole-file read spam:
 
 1. **Main session (Planner)** — Select your planner model in the Antigravity model picker (or `/model`). Locate target files, line ranges, and symbols before delegating.
-2. **Scoped worker (`.agents/agents/worker.md`)** — Discovered natively by Antigravity `/agents`. Runs on `model: flash` and only reads bounded line ranges inside explicitly named files.
+2. **Scoped worker (`.agents/agents/worker.md`)** — Discovered natively by Antigravity `/agents`. Runs with `model: inherit` (or the runtime's fastest/low-effort tier when supported) and only reads bounded line ranges inside explicitly named files.
 3. **Delegation rules (`AGENTS.md`)** — Pass exact file paths, line ranges or symbol names, a narrow objective, and the verification command; keep tiny single-line edits in the main session.
 
 Verify discovery in the CLI or Agents panel with `/agents` (`worker` appears under Available Agents) and inspect its tool log in the Subagent Detail View.

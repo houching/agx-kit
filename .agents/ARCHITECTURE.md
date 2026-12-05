@@ -124,7 +124,7 @@ Specialist AI personas for different domains.
 | `darkcode`               | Low-level systems, binary  | clean-code, darkcode, rea, red-team-tactics, systematic-debugging, vulnerability-scanner |
 | `engine-tools-builder`   | Engine tools & pipelines   | clean-code, frontend-architecture, gpui, testing-patterns |
 | `spatial-physics-architect` | Spatial computing & physics | bash-linux, clean-code, powershell-windows, testing-patterns |
-| `worker`                 | Scoped flash execution     | clean-code, lint-and-validate, verify-changes            |
+| `worker`                 | Scoped fast execution      | clean-code, lint-and-validate, verify-changes            |
 
 ---
 

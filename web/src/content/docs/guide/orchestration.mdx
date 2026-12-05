@@ -26,8 +26,8 @@ It breaks down a large request (e.g., *"Build a SaaS MVP"*) into tasks and assig
 ## The Process
 
 <StepList>
-  <Step number={1} title="Project Brief">
-    Describe the high-level goal. The orchestrator will interview you to clarify requirements.
+  <Step number={1} title="Pre-Flight & Socratic Gate">
+    Describe the high-level goal. The orchestrator checks `.agents/memory/MEMORY.md`, verifies `specs/<slug>/spec.md` (`spec-gate.md`) and `DESIGN.md` (for UI), and clarifies requirements via the Socratic Gate.
 
     ```bash
     /orchestrate Build a "Course Platform" MVP with:
@@ -38,7 +38,7 @@ It breaks down a large request (e.g., *"Build a SaaS MVP"*) into tasks and assig
     ```
   </Step>
   <Step number={2} title="Phase 1: Planning">
-    The `project-planner` agent creates a detailed roadmap (`{task-slug}.md` in the project root).
+    The `project-planner` agent creates a detailed roadmap (`{task-slug}.md` in the project root) and pauses for your approval before implementation starts.
 
     <div class="bg-[var(--v-surface)] p-3 rounded-lg text-xs font-mono border-l-2 border-teal-500 mt-2 text-[var(--v-text-2)]">
       ...<br/>
@@ -48,8 +48,8 @@ It breaks down a large request (e.g., *"Build a SaaS MVP"*) into tasks and assig
       ...
     </div>
   </Step>
-  <Step number={3} title="Phase 2: Execution">
-    Agents work in parallel. The Orchestrator monitors progress and unblocks dependencies.
+  <Step number={3} title="Phase 2: Bounded Execution & Verification">
+    After approval, the smallest coherent set of specialists (`2–5`) runs via Antigravity `/agents` and `/tasks` — in parallel only for read-only work or isolated/non-overlapping writes, and sequentially for shared dependencies — then verifies with `checklist.py`, project tests, and `/spec-verify`.
   </Step>
 </StepList>
 

@@ -26,8 +26,8 @@ import { Terminal, TerminalLine, TerminalBlock, ProTips, Tip, StepList, Step, Fe
 ## ដំណើរការការងារ (The Process)
 
 <StepList>
-  <Step number={1} title="សង្ខេបគម្រោង (Project Brief)">
-    ពិពណ៌នាអំពីគោលដៅកម្រិតខ្ពស់របស់អ្នក។ orchestrator នឹងសម្ភាសអ្នកដើម្បីបញ្ជាក់តម្រូវការ៖
+  <Step number={1} title="Pre-Flight & Socratic Gate">
+    ពិពណ៌នាអំពីគោលដៅកម្រិតខ្ពស់របស់អ្នក។ orchestrator ពិនិត្យ `.agents/memory/MEMORY.md`, `specs/<slug>/spec.md` (`spec-gate.md`), `DESIGN.md` (សម្រាប់ UI) និងសួរបញ្ជាក់តម្រូវការតាម Socratic Gate៖
 
     ```bash
     /orchestrate Build a "Course Platform" MVP with:
@@ -38,7 +38,7 @@ import { Terminal, TerminalLine, TerminalBlock, ProTips, Tip, StepList, Step, Fe
     ```
   </Step>
   <Step number={2} title="ដំណាក់កាលទី 1: រៀបចំផែនការ (Planning)">
-    `project-planner` agent បង្កើតផែនការលម្អិត (`{task-slug}.md` នៅក្នុង root នៃគម្រោង)។
+    `project-planner` agent បង្កើតផែនការលម្អិត (`{task-slug}.md` នៅក្នុង root នៃគម្រោង) ហើយរង់ចាំការអនុម័តពីអ្នកមុនពេលអនុវត្តកូដ។
 
     <div class="bg-[var(--v-surface)] p-3 rounded-lg text-xs font-mono border-l-2 border-teal-500 mt-2 text-[var(--v-text-2)]">
       ...<br/>
@@ -48,8 +48,8 @@ import { Terminal, TerminalLine, TerminalBlock, ProTips, Tip, StepList, Step, Fe
       ...
     </div>
   </Step>
-  <Step number={3} title="ដំណាក់កាលទី 2: អនុវត្តការងារ (Execution)">
-    Agent ធ្វើការស្របគ្នា។ Orchestrator ត្រួតពិនិត្យវឌ្ឍនភាព និងដោះស្រាយបញ្ហារាំងស្ទះ។
+  <Step number={3} title="ដំណាក់កាលទី 2: ការអនុវត្ត និងផ្ទៀងផ្ទាត់ (Execution & Verification)">
+    បន្ទាប់ពីការអនុម័ត ក្រុម specialist សមស្រប (`2–5`) ដំណើរការតាម Antigravity `/agents` និង `/tasks` — ស្របគ្នាសម្រាប់ការអាន ឬការសរសេរដែលបែងចែកឯកសារ/worktree ច្បាស់លាស់ និងតាមលំដាប់សម្រាប់កិច្ចការដែលពឹងផ្អែកគ្នា — រួចផ្ទៀងផ្ទាត់ដោយ `checklist.py`, តេស្តគម្រោង និង `/spec-verify`។
   </Step>
 </StepList>
 

@@ -517,7 +517,7 @@
       "version": "1.0.0"
     },
     "worker": {
-      "model": "flash",
+      "model": "inherit",
       "path": "agent/worker.md",
       "requires": {
         "skills": {
@@ -568,7 +568,7 @@
       "path": "rules/quick-reference.md",
       "priority": "P2",
       "trigger": "model_decision",
-      "version": "1.1.0"
+      "version": "1.1.1"
     },
     "request-routing": {
       "path": "rules/request-routing.md",
@@ -1472,10 +1472,12 @@
         "skills": [
           "parallel-agents",
           "coordinator-mode",
-          "spec-driven-dev"
+          "spec-driven-dev",
+          "brainstorming",
+          "verify-changes"
         ]
       },
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     "plan": {
       "artifactOutputs": [

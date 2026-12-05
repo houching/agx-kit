@@ -1,7 +1,7 @@
 {
   "$schema": "schemas/manifest-lock.schema.json",
   "components": {
-    "ARCHITECTURE.md": "5b6b57f2ca024b9036c68330bc014eacc6eee3af717f44e3cdefc39468aeb952",
+    "ARCHITECTURE.md": "55d0c45b2a0f3dc556a8446cec422d71e00a2d3e951c08f67b6b1e40e5782770",
     "CHANGELOG.md": "f1b66d29739f6cff349de682de7320cbb17b75c388a3466c30b8498ed737f050",
     "README.md": "fe192f83c8302f9cff1120fb72a407c5ffb2846aa906849eb4cd4e8117c8efd1",
     "VERSION": "8fed5fb7c53f54a6a0de3daa39eeab1eee4de3eb29fe6e27cc6cac160ffda631",
@@ -18,7 +18,7 @@
     "agent/frontend-specialist.md": "e3bdc07ebbb3e339e2300b3287376daa05d2a8f4487705205225d34e08d9b073",
     "agent/game-developer.md": "dcf76d9bc8d220bb801094eed091255118b7aff9203a8a7b98e10128030dcfd8",
     "agent/mobile-developer.md": "cf9d2ebc6015dc3e2aab092711b111a22cb822e36b3f12d4e351818ecfab6677",
-    "agent/orchestrator.md": "ddc8e9f325493f36482cddd1764ced8010c5cf976d996e7623b474bb795d4b0a",
+    "agent/orchestrator.md": "f2f138b4769c42e425d66a19b8b98d7ef5989faba7a6d87dfd28d4d09be1b8a8",
     "agent/penetration-tester.md": "842b8684209208fd03dbf181f8fe7b5e84933732fe3d4f1bd8bf18af338b67cb",
     "agent/performance-optimizer.md": "932e6ac2b3f1ecbdf230f9b2ea326208f1f829217ca5066cb46c6bfe5e44c873",
     "agent/product-manager.md": "58b6b559299b3e34f527759e00dec7056aeda0fa822b671d5e2836088ff12cb7",
@@ -29,7 +29,7 @@
     "agent/seo-specialist.md": "13bba95dd76154f16f9ecbf52d20f8e9cb946085e209dc1339f1f68dcea4c2f0",
     "agent/spatial-physics-architect.md": "b028117e8ed41da22f950f7c9060be9cb4a71a0703c868c345446519e070c6ad",
     "agent/test-engineer.md": "6b6bd8fa2af0adc9bfde25637220a38b169f8be9746b1e5bbc06a6889e41a790",
-    "agent/worker.md": "bd1909cf983ace2e81301f4b3dbbebd6871275bea8e6358a58fe0db6ee59412a",
+    "agent/worker.md": "0a06366826534e0d15813453d74566aa233a9de888811e2332e647632b90c3e1",
     "antigravity.json": "e69e16886e216762892adb9cc6aa0790205121e47ec8ae8091a0247a4566ca0a",
     "hooks.json": "c5ceba2a98dffbec0ab6195d850275bbf934e461001a887f55c255ea8f979dd6",
     "hooks/README.md": "90789e6fef77e9ce669eebca6a77afe0ca0619d671870ba4bffeca9a10368cc7",
@@ -51,8 +51,8 @@
     "rules/code-rules.md": "c53e98a8e90b805a4c949b9c3b9b453a92dc733d1604d56252789ee0c7226c23",
     "rules/core-protocol.md": "95503ed0ccc43c2f1b0e4295f48fe0f790a5419680b03082e50ef18439e83e26",
     "rules/design-rules.md": "dd0ba91acba037750a3a86bcfc91636cfce5028a3bae1007536e18047fd6bc80",
-    "rules/quick-reference.md": "0650e9fed2cc21bf0d42342830b914326cb0097280d861e49d33a64bd0946339",
-    "rules/request-routing.md": "06739e0e7f8ebd8cf224c8c8d87e0cc034e4a5f2843f38e8b416690a99545f90",
+    "rules/quick-reference.md": "9928b1b202d57d04bf8eb6029f0d4a7542c95829f2e776938cc585edb46b8fea",
+    "rules/request-routing.md": "fe562ec4d86780e649705817276c8551aa38b3a1e64cef5d6739fe2c28798ec9",
     "rules/spec-gate.md": "72f267e9da6eb2773fb10739b8b340f0e13f11fb63f99ea0e41fe39296322a2c",
     "rules/universal-rules.md": "f17b40c0ca3fa55c9fb5238f5a4158ba685d47477d197e57119f0f90aebd3dac",
     "schemas/component-frontmatter.schema.json": "d0f848e22bcb6301586721551128d570da245a2ef3870b1215dfcf3fe9c349d6",
@@ -1694,7 +1694,7 @@
     "workflows/debug.md": "1a6fbfe0ea48a3590d08c8db842b7cf9b7906f953b10e24cd525b7fd6b53070d",
     "workflows/deploy.md": "f3141b4125f8c49c6cb34986a75473589a2b4d53ca9ac092b9677a0c0186c158",
     "workflows/enhance.md": "fd913ca826afb2e2cbd54a4e316cf3ea5d779d56e02ae3b0a8cc99feecdbc736",
-    "workflows/orchestrate.md": "d6f5a31afe262cdb57eeb435938fcb8452b71c3365fe82432e5a663a16e4a1fb",
+    "workflows/orchestrate.md": "0e9281b29b152c70d56a90222c49e18cbd36b2756ca54ff4beecc67fb5f59a3d",
     "workflows/plan.md": "0b919094c694fbff3ad3c5d62abcfe520b2bde2375b0199021ebccce1319ad09",
     "workflows/preview.md": "94f948c78916a473838a04b15860b9490b25c2a8b39f0d211f63884ec33a8bd1",
     "workflows/remember.md": "58ae91f31bca164f2a1c3c2d102e676e431c5898a42212a92d2d54f2a545a5fe",
@@ -1706,6 +1706,6 @@
     "workflows/verify.md": "2dc26bcbe24c7e71571953da75629521ea3d7a0a444a7101e3601b39864971fc"
   },
   "kitVersion": "2026.11.28",
-  "manifestSha256": "b2cb29aef1f184d215d6609472994689b93813ff6e7e3e22c959b5b1395ae78c",
+  "manifestSha256": "8d324f7c4e8334e31d49e938c79c68479e7d5cb232489fbfa522a209442b30a5",
   "schemaVersion": "1.0.0"
 }

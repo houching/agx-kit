@@ -7,7 +7,9 @@ This project uses calendar versioning in `YYYY.M.D` format.
 
 ## [Unreleased]
 
-No unreleased changes.
+### Changed
+- **Antigravity-First `/orchestrate` Workflow:** Replaced the rigid 3-agent minimum with bounded specialist selection (`2–5` specialists), added pre-flight Memory/Branch, Mode/Socratic, Spec (`spec-gate.md`), and Design (`design-rules.md`) gates, enforced isolated or sequential write ownership, expanded the agent roster to all 25 agents (including `worker`), added the Delegation Contract & Trust Boundary block, and aligned verification (`checklist.py` + `/spec-verify`) and report format with `orchestrator.md`.
+- **Model-Agnostic `worker` & Docs:** Switched `.agents/agent/worker.md` and `.agents/agents/worker.md` from `model: flash` to `model: inherit`, updated orchestration rules, `ARCHITECTURE.md`, `manifest.json`/`manifest.lock.json`, `DEPENDENCY_GRAPH.md`, `README.md`/`README-KM.md` agent counts (`25`), and bilingual Astro documentation (`web/`).
 
 ## [2026.11.28] - 2026-11-28
 

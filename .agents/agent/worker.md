@@ -2,7 +2,7 @@
 name: worker
 description: Fast, scoped code-execution subagent. Use for implementing specific edits, writing tests, or running checks on explicitly named files.
 tools: Read, Grep, Glob, Bash, Write, Edit
-model: flash
+model: inherit
 version: 1.0.0
 skills: clean-code, lint-and-validate, verify-changes
 ---

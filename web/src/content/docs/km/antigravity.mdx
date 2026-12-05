@@ -81,12 +81,12 @@ Doctor ពិនិត្យមើល discovery, MCP, hooks, orchestration, ក�
 
 ---
 
-## លំនាំ Planner + Flash Worker (Planner + Flash Worker Pattern)
+## លំនាំ Planner + Scoped Worker (Planner + Scoped Worker Pattern)
 
-ផ្គូផ្គងម៉ូដែល Planner នៅក្នុងវគ្គមេជាមួយ subagent `worker` ដែលមានដែនកំណត់ (`model: flash`) ដើម្បីសន្សំសំចៃ quota និងជៀសវាងការអានឯកសារទាំងមូលដោយឥតប្រយោជន៍៖
+ផ្គូផ្គងម៉ូដែល Planner នៅក្នុងវគ្គមេជាមួយ subagent `worker` ដែលមានដែនកំណត់ (`model: inherit` ជាលំនាំដើម ឬម៉ូដែល fast/low-effort របស់ runtime) ដើម្បីសន្សំសំចៃ quota និងជៀសវាងការអានឯកសារទាំងមូលដោយឥតប្រយោជន៍៖
 
 1. **វគ្គមេ (Planner)** — ជ្រើសរើសម៉ូដែល Planner នៅក្នុងកម្មវិធីជ្រើសម៉ូដែល Antigravity (ឬ `/model`)។ រកទីតាំងឯកសារ ជួរបន្ទាត់ និង symbol ជាក់លាក់ជាមុនសិនមុននឹងផ្ទេរភារកិច្ច។
-2. **Scoped worker (`.agents/agents/worker.md`)** — ត្រូវបានរកឃើញដោយផ្ទាល់ដោយ `/agents` របស់ Antigravity។ ដំណើរការលើ `model: flash` ហើយអានតែជួរបន្ទាត់ដែលបានកំណត់ក្នុងឯកសារដែលបានបញ្ជាក់ប៉ុណ្ណោះ។
+2. **Scoped worker (`.agents/agents/worker.md`)** — ត្រូវបានរកឃើញដោយផ្ទាល់ដោយ `/agents` របស់ Antigravity។ ដំណើរការលើ `model: inherit` (ឬម៉ូដែល fast/low-effort នៅពេលគាំទ្រ) ហើយអានតែជួរបន្ទាត់ដែលបានកំណត់ក្នុងឯកសារដែលបានបញ្ជាក់ប៉ុណ្ណោះ។
 3. **ច្បាប់ផ្ទេរភារកិច្ច (`AGENTS.md`)** — ផ្ដល់ផ្លូវឯកសារ ជួរបន្ទាត់ ឬឈ្មោះ symbol ជាក់លាក់ គោលបំណងតូចចង្អៀតមួយ និងពាក្យបញ្ជាផ្ទៀងផ្ទាត់។ កុំផ្ទេរភារកិច្ចកែសម្រួលមួយបន្ទាត់តូចៗ។
 
 ផ្ទៀងផ្ទាត់ការរកឃើញតាម `/agents` (ធានាថា `worker` បង្ហាញក្រោម Available Agents) និងពិនិត្យកំណត់ហេតុ tool ក្នុង Subagent Detail View។

@@ -22,7 +22,7 @@ AGX Kit ដំឡើងកិច្ចសន្យា workspace ពេញលេ�
 | សមត្ថភាព | ការអនុវត្តក្នុងផលិតកម្ម |
 | --- | --- |
 | ការស្វែងរក Rules និង skills | `.agents/rules/`, `.agents/skills/`, `.agents/workflows/` |
-| ការបញ្ជូនបន្តឯកទេស (Specialist routing) | និយមន័យតួនាទីចំនួន 24 និង intelligent-routing skills |
+| ការបញ្ជូនបន្តឯកទេស (Specialist routing) | និយមន័យតួនាទីចំនួន 25 និង intelligent-routing skills |
 | បរិបទយូរអង្វែង (Persistent context) | `.agents/memory/` និងការណែនាំអំពីការបង្រួមបរិបទ (context-compression) |
 | ការសម្របសម្រួល (Orchestration) | `/coordinate`, `/orchestrate`, `/agents` និង `/tasks` របស់ Antigravity |
 | MCP | ការកំណត់រចនាសម្ព័ន្ធ Workspace រួមជាមួយនឹងឧបករណ៍ជំនួយសមកាលកម្មច្បាស់លាស់ និងការបម្រុងទុក |
@@ -164,7 +164,7 @@ agy plugin list
 
 | Component | Count | Purpose |
 | --- | ---: | --- |
-| Agents | 24 | និយមន័យតួនាទីឯកទេស និងការសម្របសម្រួល |
+| Agents | 25 | និយមន័យតួនាទីឯកទេស និងការសម្របសម្រួល |
 | Skills | 56 | ចំណេះដឹងជំនាញតាមតម្រូវការ និងឧបករណ៍ជំនួយផ្ទៀងផ្ទាត់ដែលអាចដំណើរការបាន |
 | Workflows | 16 | នីតិវិធី slash command ដែលអាចធ្វើឡើងវិញបាន |
 | Rules | 7 | ការកំណត់ routing, spec-gate, សុវត្ថិភាព, ការរចនា និងកូដសម្រាប់ workspace ទាំងមូល |

@@ -3,7 +3,7 @@ name: worker
 description: Fast, scoped code-execution subagent. Use for implementing specific edits, writing tests, or running checks on explicitly named files.
 subagent: true
 mainAgent: false
-model: flash
+model: inherit
 tools:
   - grep_search
   - view_file

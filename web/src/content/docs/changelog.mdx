@@ -9,6 +9,14 @@ Release history and version notes for AGX Kit.
 
 ---
 
+## Unreleased <Badge text="Pending" variant="note" />
+
+### Changed
+- **Antigravity-First `/orchestrate` Workflow:** Replaced the rigid 3-agent minimum with bounded specialist selection (`2–5` specialists), added pre-flight Memory/Branch, Mode/Socratic, Spec (`spec-gate.md`), and Design (`design-rules.md`) gates, enforced isolated or sequential write ownership, expanded the roster to all 25 agents, added the Delegation Contract & Trust Boundary, and aligned verification (`checklist.py` + `/spec-verify`) and report output with `orchestrator.md`.
+- **Model-Agnostic `worker` & Documentation:** Switched `worker` from `model: flash` to `model: inherit` across agent definitions and docs so subagent execution adapts cleanly across Antigravity model updates.
+
+---
+
 ## 2026.11.28 — 2026-11-28 <Badge text="Baseline" variant="tip" />
 
 > Clean-slate baseline release 2026.11.28: Antigravity-native AGX Kit (24 agents, 56 skills, 16 workflows, 7 rules), full Bun runtime migration, Astro Starlight bilingual docs (EN/KM) with TypeScript 7.1 content mapper, and Cloudflare Pages deployment.

@@ -9,6 +9,14 @@ import { Badge } from '@astrojs/starlight/components';
 
 ---
 
+## Unreleased <Badge text="Pending" variant="note" />
+
+### បានផ្លាស់ប្តូរ (Changed)
+- **លំហូរការងារ `/orchestrate` បែប Antigravity-First៖** ជំនួសលក្ខខណ្ឌតម្រូវ 3 agent ដោយការជ្រើសរើស specialist តាមទំហំសមស្រប (`2–5` agents), បន្ថែម Pre-Flight Gates (Memory/Branch, Mode/Socratic, `spec-gate.md`, និង `design-rules.md`), កំណត់ការសរសេរស្របគ្នាតែពេលមានការបែងចែកឯកសារឬ worktree ច្បាស់លាស់, បន្ថែមបញ្ជី agent ទាំង 25 និងកិច្ចសន្យា Delegation/Trust Boundary ព្រមទាំងតម្រឹម `checklist.py` និង `/spec-verify` ជាមួយ `orchestrator.md`។
+- **`worker` មិនចងជាប់ឈ្មោះម៉ូដែល (Model-Agnostic)៖** ប្តូរ `worker` ពី `model: flash` ទៅ `model: inherit` នៅក្នុងនិយមន័យ agent និងឯកសារបង្ហាញ ដើម្បីឱ្យដំណើរការបានរលូនពេល Antigravity ផ្លាស់ប្តូរឈ្មោះម៉ូដែល។
+
+---
+
 ## 2026.11.28 — 2026-11-28 <Badge text="Baseline" variant="tip" />
 
 > កំណែមូលដ្ឋានថ្មី 2026.11.28: AGX Kit បែប Antigravity-native (24 ភ្នាក់ងារ, 56 ជំនាញ, 16 workflows, 7 rules), បម្លាស់ប្តូរទាំងស្រុងទៅ Bun, ឯកសារ Astro Starlight ពីរភាសា (EN/KM) ជាមួយ TypeScript 7.1 content mapper និងការដាក់ឱ្យដំណើរការលើ Cloudflare Pages។

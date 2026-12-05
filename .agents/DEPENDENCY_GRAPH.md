@@ -134,6 +134,8 @@ flowchart LR
   W_orchestrate -.-> S_parallel_agents
   W_orchestrate -.-> S_coordinator_mode
   W_orchestrate -.-> S_spec_driven_dev
+  W_orchestrate -.-> S_brainstorming
+  W_orchestrate -.-> S_verify_changes
   W_plan --> A_project_planner
   W_plan -.-> S_plan_writing
   W_plan -.-> S_architecture

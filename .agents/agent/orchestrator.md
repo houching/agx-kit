@@ -102,7 +102,7 @@ Use the smallest coherent set, normally two to five specialists.
 | `debugger` | Root-cause analysis and targeted fixes |
 | `performance-optimizer` | Profiling and performance remediation |
 | `documentation-writer` | Documentation only when requested or required by the change |
-| `worker` | Fast, scoped edits, tests, and checks on explicitly named files (`model: flash`) |
+| `worker` | Fast, scoped edits, tests, and checks on explicitly named files (`model: inherit` by default; use the runtime's fastest/low-effort option when supported) |
 
 Routing rules:
 
